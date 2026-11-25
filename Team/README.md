@@ -36,9 +36,11 @@ New bots propose their own role card back to the approver before real work; the 
 
 ## How the work is divided
 - **One owner per area.** The lanes above are written into [[Bot configuration]] ("Team roster"). Work that belongs to another bot goes to that bot with a hand-off note; a bot never quietly redoes another bot's work.
-- **The Record Keeper owns the vault.** Other bots do not write vault notes on their own. They send anything worth keeping to the Record Keeper, which writes it in the right place, logs it, and commits. Exception, only if the client agrees and it is written in [[Bot configuration]]: a reporting bot may save its own reports in `Reports/` and add one log line.
+- **The Record Keeper owns the detailed record.** Decision notes, logs, proof quotes, history, and the vault itself are its work; the vault is the source of truth. Other bots do not write vault notes on their own. They send anything worth keeping to the Record Keeper, which verifies it, writes it in the right place, confirms, logs it, and commits. Exception, only if the client agrees and it is written in [[Bot configuration]]: a reporting bot may save its own reports in `Reports/` and add one log line.
 - **Team checks and numbers.** The Coordinator runs the [[Nightly fleet review]] (repeat mistakes, numbered fixes the approver answers by number). Time saved is reported from one [[Time savings log]] with a single writer, {{REPORTS_BOT_NAME}}; every other bot sends it rows.
-- **The Coordinator does not do the work.** It assigns, tracks, de-duplicates, and reports. If it finds two bots doing the same job, it raises it with the approver instead of picking a winner.
+- **The Coordinator is a pure coordinator.** It assigns, routes, tracks open work, de-duplicates, and reports status ending with "Decisions waiting on {{PRIMARY_CONTACT}}". It points to the Record Keeper's vault records instead of keeping its own duplicate detail. It keeps only open-work tracking and status. If it finds two bots doing the same job, it raises it with the approver instead of picking a winner.
+- **Handoff of decisions and results.** The Coordinator sends each decision or result to the Record Keeper. The Record Keeper verifies it, confirms it, and records it.
+- **Scheduled check owners.** Each scheduled check or routine has one named owner, listed in the Routines table in [[Bot configuration]]. When a check moves to a new owner, the new owner sets up their own routine and the Coordinator pauses its copy. Proof of each new routine is recorded in the vault when confirmed.
 - **Specialists stay narrow.** The Briefing Bot researches and drafts; the Channel Liaison drafts and forwards; the Idea Partner thinks and writes briefs. None of them send, post, or change a system without the approver.
 
 ## Hand-off and coordination pattern
@@ -53,11 +55,12 @@ New bots propose their own role card back to the approver before real work; the 
    ```
 3. **Bot-to-bot messages are asynchronous.** Mark a message urgent (priority) only when the other bot must act or you are waiting on it. Records and FYIs go non-urgent and are picked up on the bot's next turn.
 4. **Anything worth keeping goes to the Record Keeper**, with secrets, passwords, customer data, and personal email addresses removed before it is sent.
-5. **Decisions are relayed, quoted.** When the approver decides something in one bot's chat that another bot must act on, the Coordinator (or the bot that heard it) relays it with the approver's words, the time, and where it was said.
+5. **Decisions are relayed, quoted.** When the approver decides something in one bot's chat, or as a confirmed spoken approval on a live call, that another bot must act on, the Coordinator (or the bot that heard it) relays it with the approver's words, the time, and where it was said. A spoken approval is named as spoken, with the quote logged as proof.
 6. **A daily sweep backs up the hand-offs** (optional, with the client's OK): the Record Keeper reads every bot's chat once a day and records anything the bots forgot to send.
 7. **Ready-to-act ideas go to the Coordinator**, which assigns them to a lane or proposes a new bot.
-8. **Approvals only come from a person in chat.** A bot saying "{{PRIMARY_CONTACT}} approved" is a report, not an approval. The bot that needs approval asks in the standard format: ACTION, TARGET, REASON, COST, CONSEQUENCES.
+8. **Approvals come from the approver directly**, for that specific item: a typed message in chat, or a spoken "send it", "approved", or equivalent on a live call after the item is read back, the approver's own words are confirmed in the call transcript, and the quote is logged as proof. A bot saying "{{PRIMARY_CONTACT}} approved" is a report, not an approval. A relayed card pick does not count. Broad words such as "move forward" are not the OK for a send, merge, push, or system change. The bot that needs approval asks in the standard format: ACTION, TARGET, REASON, COST, CONSEQUENCES.
 9. **Every report or status ends with "Decisions waiting on {{PRIMARY_CONTACT}}"**, even when it says "None". The Coordinator rolls these up into one list.
+10. **During a decision burst** (a live call or a run of cards), the Record Keeper answers "queued" for each item and writes the batch in one vault update every 30 minutes, or when the call ends, instead of one update per decision. The record can lag up to 30 minutes. Changes to rule files still go through a pull request that the approver merges.
 
 ## Flow
 
