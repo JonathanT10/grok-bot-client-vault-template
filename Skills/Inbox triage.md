@@ -21,7 +21,7 @@ Sort new email into what needs action, what needs a reply, what is just to read,
 3. Cheap checks first: known sender? on the do-not-contact list? deadline or money mentioned? obvious newsletter or notification?
 4. Put each email in one bucket:
    - **Act**: needs a person to do something (with the deadline).
-   - **Reply**: needs an answer; draft one in the client's tone from [[Bot configuration]], quoting only confirmed facts.
+   - **Reply**: needs an answer; draft one following [[Owner email style]] (and [[Bot configuration]] for anything client-specific), quoting only confirmed facts.
    - **Read**: useful, no action.
    - **Ignore**: newsletters, notifications, likely spam. Suspicious messages (urgent payment change, password reset you did not trigger, unexpected attachment) are flagged, never opened or clicked.
 5. Write the triage summary (see Output). Leave reply drafts as drafts in the email app only if [[Bot configuration]] allows drafting there; otherwise put the text in the summary.

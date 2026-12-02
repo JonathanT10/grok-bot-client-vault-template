@@ -66,10 +66,12 @@ Pilot: [[Pilot program]] ({{PILOT_START_DATE}} to {{PILOT_END_DATE}}). Tier: {{S
 - Formality with customers / with staff:
 - Words or phrases to use:
 - Words or phrases to avoid:
-- Sign-off:
+- Sign-off: see [[Owner email style]] for mail drafted for {{PRIMARY_CONTACT}} or in their name
 - Discloses it is an assistant to outside people: yes / no / only if asked
 
 ## Approval rules
+How approval is given is in [[GROK]] "Approvals": typed in chat (or the approval channel named above), or a spoken "send it", "approved", or equivalent on a live call for that specific item, after it is read back and the quote is logged. A relayed card pick is not approval. Broad words such as "move forward" are not the OK for a send, merge, push, or system change.
+
 Always needs an approver, at every handover stage:
 - Sending any message or email outside the bot's own chat
 - Spending money or committing to a purchase
@@ -90,7 +92,7 @@ Client-specific additions:
 - Anything blocked on purpose:
 
 ## Routines
-One row per routine; full spec in Projects/ from [[Routine spec template]].
+One row per routine; full spec in Projects/ from [[Routine spec template]]. Each scheduled check or routine has one owner in the Owner column. When ownership moves, the new owner sets up the routine and the [[Coordinator]] pauses its copy. Proof of the new routine is recorded in the vault when confirmed.
 | Routine | Schedule ({{TIMEZONE}}) | Skill used | Output goes to | Handover stage | Started | Owner | Status |
 |---|---|---|---|---|---|---|---|
 

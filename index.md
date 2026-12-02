@@ -47,6 +47,7 @@ Map of the {{CLIENT_NAME}} vault. {{BOT_NAME}} reads this right after [[GROK]]. 
 - [[Service scope]]: what the service covers, response times, what is out of scope
 - [[Glossary]]: the business's own words, acronyms, product names
 - [[Bot playbook]]: shared rules and lessons learned
+- [[Owner email style]]: how to draft email for {{PRIMARY_CONTACT}} or in their name
 - [[Decision patterns for bots]]: how the bot makes judgment calls
 - [[AI disclosure wording]]: how outside people are told they are dealing with an AI assistant
 - [[Personal device rules]]: optional rules for staff using personal phones or computers
