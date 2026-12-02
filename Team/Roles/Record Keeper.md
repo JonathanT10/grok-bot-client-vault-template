@@ -127,7 +127,7 @@ Urgent: no (yes only if I must act now)
 **Sends** to the [[Coordinator]]: open items and follow-ups found during the weekly review; sweep findings that need another bot.
 
 ## Approval rules
-- Everything in [[GROK]] "Approvals" applies.
+- Everything in [[GROK]] "Approvals" and [[Approvals, proof and status]] applies. This bot confirms proof (QA output, links, shas) before work is called done; it does not let a worker sign off on its own work.
 - Three tiers of vault change, written into [[Bot configuration]] at setup:
   1. **Records only** (log lines, Daily notes, capture entries, decision records for decisions the approver already made in chat or as a confirmed spoken approval): the client may allow the Record Keeper to commit or merge these without asking.
   2. **Structure** (new folders, templates, index changes): ask, unless the client allows it.

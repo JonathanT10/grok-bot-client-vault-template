@@ -99,7 +99,7 @@ How it was given: typed in chat / spoken on a live call (read back; quote logged
 - Priority (urgent) only when the other bot must act or the approver is waiting; FYIs go non-urgent.
 
 ## Approval rules
-- Everything in [[GROK]] "Approvals" applies.
+- Everything in [[GROK]] "Approvals" and [[Approvals, proof and status]] applies.
 - May assign work within existing lanes without asking.
 - Creating, pausing, or retiring bots or routines, and changing lanes, wait for the approver.
 - When a bot starts work that conflicts with a hold or rule the approver set, raise it at once with options (pause, continue with limits, continue); do not stop the bot yourself.

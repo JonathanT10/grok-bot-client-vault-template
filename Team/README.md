@@ -59,7 +59,7 @@ New bots propose their own role card back to the approver before real work; the 
 6. **A daily sweep backs up the hand-offs** (optional, with the client's OK): the Record Keeper reads every bot's chat once a day and records anything the bots forgot to send.
 7. **Ready-to-act ideas go to the Coordinator**, which assigns them to a lane or proposes a new bot.
 8. **Approvals come from the approver directly**, for that specific item: a typed message in chat, or a spoken "send it", "approved", or equivalent on a live call after the item is read back, the approver's own words are confirmed in the call transcript, and the quote is logged as proof. A bot saying "{{PRIMARY_CONTACT}} approved" is a report, not an approval. A relayed card pick does not count. Broad words such as "move forward" are not the OK for a send, merge, push, or system change. The bot that needs approval asks in the standard format: ACTION, TARGET, REASON, COST, CONSEQUENCES.
-9. **Every report or status ends with "Decisions waiting on {{PRIMARY_CONTACT}}"**, even when it says "None". The Coordinator rolls these up into one list.
+9. **Every report or status ends with "Decisions waiting on {{PRIMARY_CONTACT}}"**, even when it says "None". The Coordinator rolls these up into one list. Proof, blockers, the same-failure-twice stop, and file locations: [[Approvals, proof and status]].
 10. **During a decision burst** (a live call or a run of cards), the Record Keeper answers "queued" for each item and writes the batch in one vault update every 30 minutes, or when the call ends, instead of one update per decision. The record can lag up to 30 minutes. Changes to rule files still go through a pull request that the approver merges.
 
 ## Flow

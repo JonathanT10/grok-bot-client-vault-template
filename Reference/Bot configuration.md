@@ -84,7 +84,7 @@ Client-specific additions:
 - Never:
 - Allowed without asking after week 4 (list exactly; internal routine posts only if [[Guardrails policy]] section 3a is signed, destinations by name):
 - Spending limit: none unless written here
-- Approval request format: ACTION, TARGET, REASON, COST, CONSEQUENCES
+- Approval request format: ACTION, TARGET, REASON, COST, CONSEQUENCES. Proof, blockers, and status: [[Approvals, proof and status]].
 
 ## Auto-review and safety settings
 - Auto-review / safety check: (setting and date)
