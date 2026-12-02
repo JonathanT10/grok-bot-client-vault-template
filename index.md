@@ -47,6 +47,7 @@ Map of the {{CLIENT_NAME}} vault. {{BOT_NAME}} reads this right after [[GROK]]. 
 - [[Service scope]]: what the service covers, response times, what is out of scope
 - [[Glossary]]: the business's own words, acronyms, product names
 - [[Bot playbook]]: shared rules and lessons learned
+- [[Approvals, proof and status]]: who approves, how to ask, blockers, proof of done, status shape, and where held asks live
 - [[Owner email style]]: how to draft email for {{PRIMARY_CONTACT}} or in their name
 - [[Decision patterns for bots]]: how the bot makes judgment calls
 - [[AI disclosure wording]]: how outside people are told they are dealing with an AI assistant
@@ -97,6 +98,7 @@ Map of the {{CLIENT_NAME}} vault. {{BOT_NAME}} reads this right after [[GROK]]. 
 - [[Meeting note template]]
 - [[Incident note template]]
 - [[Change request template]]
+- [[Approval or status note template]]: fill-in for a held approval ask, a blocker, or a short status
 - [[Monthly report template]]
 - [[30-day review template]]: adoption, safety, changes, and decision 30 days after go-live
 - [[Fleet review]]: nightly fleet review file (saved to Reports/Fleet reviews/YYYY-MM-DD.md)

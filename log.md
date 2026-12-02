@@ -8,3 +8,4 @@ One line per meaningful change, newest at the bottom. Format:
 
 ## Entries
 - {{START_DATE}} {{PROVIDER_NAME}}: vault created from the Grok Bot client vault template for {{CLIENT_NAME}}.
+- {{START_DATE}} {{PROVIDER_NAME}}: added [[Approvals, proof and status]] and [[Approval or status note template]] -> [[Approvals, proof and status]]

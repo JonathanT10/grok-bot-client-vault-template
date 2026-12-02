@@ -27,7 +27,7 @@ Approver:
 - In scope of [[Service scope]]? yes / no
 
 ## Approval
-- ACTION / TARGET / REASON / COST / CONSEQUENCES:
+- ACTION / TARGET / REASON / COST / CONSEQUENCES: (see [[Approvals, proof and status]])
 - Approved by, date:
 
 ## Done

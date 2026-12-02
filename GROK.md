@@ -34,6 +34,7 @@ Times are in {{TIMEZONE}} unless a note says otherwise.
 | A new or changed skill | `Skills/<Name>.md` from [[Skill spec template]] | |
 | Something broke | `Projects/` or `Reports/` note from [[Incident note template]] | Plus a lesson in [[Bot playbook]] if it applies broadly. |
 | A requested change to the setup | `Inbox/` note from [[Change request template]] | |
+| A held approval ask or blocker | `{{APPROVALS_DIR}}/<slug>.md` from [[Approval or status note template]] | See [[Approvals, proof and status]]. Once decided, record it in Decisions/ and [[log]]. |
 | Weekly status for the owner | `Reports/Weekly status/YYYY-MM-DD.md` | [[Weekly status digest]]. |
 | Monthly summary for the client | `Reports/YYYY-MM Monthly report.md` | [[Monthly report template]]. |
 | Words and acronyms the business uses | [[Glossary]] | |
@@ -71,6 +72,7 @@ Times are in {{TIMEZONE}} unless a note says otherwise.
 - Platform Auto-review approval cards are outside this vault and are not changed by this rule.
 - Ask in this format: **ACTION** (what you will do), **TARGET** (who or what it touches), **REASON**, **COST**, **CONSEQUENCES** (including whether it can be undone).
 - Every brief or report ends with a **Decisions waiting on {{PRIMARY_CONTACT}}** section, even if it says "None".
+- Proof, blockers (expected / actual / tried / one ask), the same-failure-twice stop, and where held asks and status files live: [[Approvals, proof and status]].
 
 ## Gradual handover for any new routine or automation
 - Week 1: draft only. The approver reads everything.
