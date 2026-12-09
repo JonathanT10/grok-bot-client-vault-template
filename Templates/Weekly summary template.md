@@ -13,6 +13,12 @@ Customer-facing only. No client names, credentials, private chat, or internal re
 ## What changed in the template
 | Area | What landed | Where to look |
 |---|---|---|
+| (area) | (what landed on main this week) | `path/to/note.md` |
+
+## Where to look
+| Start here | Why it matters |
+|---|---|
+| `path/to/note.md` | (why a customer opens this during setup) |
 
 ## Setup process reminders
 (Only steps that changed or that new customers often miss. Link to Onboarding/ and README.md.)
@@ -30,5 +36,5 @@ Customer-facing only. No client names, credentials, private chat, or internal re
 -
 
 ## Sources
-- Git history for the week
+- Git history for the week (commit SHAs and file paths only)
 - README.md / GROK.md / Onboarding notes touched
