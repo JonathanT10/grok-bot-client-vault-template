@@ -12,3 +12,4 @@ One line per meaningful change, newest at the bottom. Format:
 - 2026-11-05 17:00 (UTC) Template Builder: weekly summary path added -> Reports/Weekly summaries/2026-11-05.md
 - 2026-11-05 17:16 (UTC) Template Builder: Relay option added to the weekly summary -> Reports/Weekly summaries/2026-11-05.md
 - 2026-12-15 Template Builder: weekly summary added -> Reports/Weekly summaries/2026-12-15.md
+- 2026-12-22 Template Builder: weekly summary added -> Reports/Weekly summaries/2026-12-22.md
